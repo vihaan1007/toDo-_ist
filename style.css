@@ -1,0 +1,137 @@
+*{
+    color: whitesmoke;
+}
+
+body{
+    background-color: rgb(30, 30, 30);
+    margin: 20px 20px 20px 20px;
+}
+
+footer{
+    color: whitesmoke;
+    background-color: rgb(40, 40, 40);
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+}
+
+.uh{
+    color: #ff8a8a;
+}
+
+.um{
+    color: #ffe58a;
+}
+
+.ul{
+    color: #b8ff8a;
+}
+
+.a{
+    color: #8ee6de;
+}
+
+.c{
+    color: #00ffcc;;
+}
+
+.p{
+    color: #ff4d88;
+}
+
+.uht{
+    color: #e6b3b3;
+}
+
+.umt{
+    color: #d9cca0;
+}
+
+.ult{
+    color: #b8d9a8;
+}
+
+.at{
+    color: #a8d9d5;
+}
+
+.ct{
+    color: #d9c89e;
+}
+
+.pt{
+    color: #b0b0b0;
+}
+
+#ca{
+    background-color: #8B0000;
+    color: #ffd6d6;
+    position: fixed;
+    right: 250px;
+    top: 450px;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 80px 30px;
+}
+
+#addBtn{
+    position: fixed;
+    right: 150px;
+    top: 350px;
+    background-color: #2E8B57;
+    color: white;
+}
+
+#taskIn{
+    position: fixed;
+    right: 250px;
+    top: 300px;
+    background-color: rgb(50,50,50);
+    color: whitesmoke;
+}
+
+
+#slcUr{
+    position: fixed;
+    right: 300px;
+    top: 400px;
+    background-color: rgb(50,50,50);
+    color: whitesmoke;
+}
+
+#delBtn{
+    position: fixed;
+    right: 150px;
+    top: 300px;
+    background-color:#B22222;
+    color:white;
+}
+
+#cBtn{
+    position: fixed;
+    right: 150px;
+    top: 400px;
+    background-color: #DAA520;
+    color: black;
+}
+
+button:active{
+    transform: scale(0.9);
+}
+
+#cat{
+    color: #a8d9d5;
+    position: fixed;
+    top: 455px;
+    right: 140px;
+}
+
+#per{
+    color: #8ee6de;
+    position: fixed;
+    top: 150px;
+    right: 300px;
+    font-size: xx-large;
+}
